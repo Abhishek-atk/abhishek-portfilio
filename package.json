@@ -1,0 +1,19 @@
+{
+  "name": "abhishek-portfolio-backend",
+  "version": "1.0.0",
+  "description": "this backend use for sending contact form in personal portfolio",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "abhishek atk",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "nodemailer": "^7.0.6"
+  }
+}
